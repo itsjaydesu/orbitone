@@ -1,4 +1,4 @@
-minimumReleaseAge: 10080
+minimumReleaseAge: 5760
 minimumReleaseAgeStrict: true
 trustPolicy: no-downgrade
 blockExoticSubdeps: true
