@@ -7,7 +7,6 @@ coverage/
 !.env.example
 tsconfig.tsbuildinfo
 .factory/
-AGENTS.md
 tasks/
 /MIDI/
 metadata.json
